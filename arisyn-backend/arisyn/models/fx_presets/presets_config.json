@@ -1,0 +1,113 @@
+{
+  "presets": {
+    "default": {
+      "name": "Default",
+      "description": "Light enhancement with gentle compression",
+      "parameters": {
+        "compression": {
+          "ratio": 2.0,
+          "threshold": -20,
+          "attack": 10,
+          "release": 100
+        },
+        "eq": {
+          "boost": 2.0,
+          "frequency": 3000
+        }
+      }
+    },
+    "professional": {
+      "name": "Professional",
+      "description": "Multi-stage professional processing",
+      "parameters": {
+        "compression": {
+          "ratio": 4.0,
+          "threshold": -18,
+          "attack": 5,
+          "release": 50
+        },
+        "eq": {
+          "boost": 3.0,
+          "frequency": 3000
+        },
+        "saturation": {
+          "drive": 0.3,
+          "warmth": false
+        },
+        "limiting": {
+          "threshold": 0.95
+        }
+      }
+    },
+    "vocal_enhancer": {
+      "name": "Vocal Enhancer",
+      "description": "Vocal-focused enhancement with frequency optimization",
+      "parameters": {
+        "vocal_range": {
+          "low_freq": 100,
+          "high_freq": 5000
+        },
+        "compression": {
+          "ratio": 3.0,
+          "threshold": -20
+        },
+        "presence": {
+          "frequency": 4000,
+          "boost": 2.0
+        }
+      }
+    },
+    "warm_tube": {
+      "name": "Warm Tube",
+      "description": "Warm tube saturation with analog-style compression",
+      "parameters": {
+        "saturation": {
+          "drive": 0.5,
+          "warmth": true
+        },
+        "compression": {
+          "ratio": 2.5,
+          "threshold": -22
+        }
+      }
+    },
+    "crystal_clear": {
+      "name": "Crystal Clear",
+      "description": "Crystal clear processing with de-essing",
+      "parameters": {
+        "de_essing": {
+          "frequency_low": 5000,
+          "frequency_high": 10000,
+          "reduction": 0.5
+        },
+        "presence": {
+          "frequency": 5000,
+          "boost": 2.5
+        },
+        "compression": {
+          "ratio": 2.0,
+          "threshold": -24
+        }
+      }
+    },
+    "vintage_vibe": {
+      "name": "Vintage Vibe",
+      "description": "Vintage-style processing with tape saturation",
+      "parameters": {
+        "vintage": {
+          "cutoff_frequency": 12000,
+          "tape_saturation": 1.1
+        },
+        "saturation": {
+          "drive": 0.4,
+          "warmth": false
+        }
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "created": "2025-01-07",
+    "author": "Arisyn AI"
+  }
+}
